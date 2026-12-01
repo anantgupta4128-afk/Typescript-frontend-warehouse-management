@@ -1,4 +1,4 @@
-const BASE = `${__API_BASE_URL__}/api`;
+const BASE = "https://full-stack-take-home-warehouse.onrender.com/api";
 const TOKEN_KEY = "wms_token";
 
 export type Role = "admin" | "auditor" | "technician";
